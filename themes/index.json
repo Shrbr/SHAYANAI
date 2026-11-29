@@ -1,0 +1,24 @@
+{
+ "themes": [
+  {
+   "id": "iran",
+   "version": 1,
+   "file": "themes/iran/theme.css",
+   "name": {
+    "en": "Persian Heritage",
+    "fa": "میراث ایرانی"
+   },
+   "desc": {
+    "en": "Mehrab arch, girih tiles, eslimi corners, lapis & turquoise & gold.",
+    "fa": "قاب مهراب، گره‌چینی، اسلیمی، لاجورد و فیروزه و زر."
+   },
+   "swatches": [
+    "#1B3A8C",
+    "#1FA9B8",
+    "#E8B84A",
+    "#C0392B",
+    "#F7EFD8"
+   ]
+  }
+ ]
+}
