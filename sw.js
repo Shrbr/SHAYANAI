@@ -1,6 +1,6 @@
-const SHELL_CACHE = "shayan-ai-shell-v19";
+const SHELL_CACHE = "shayan-ai-shell-v20";
 const SHARE_CACHE = "shayan-ai-share-inbox";
-const SHELL_FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
+const SHELL_FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png", "./themes/index.json", "./themes/iran/theme.css"];
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
